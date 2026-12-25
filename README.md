@@ -6,7 +6,7 @@ in, on laptops (VS Code Dev Containers), in GitLab CI and on the car.
 ## Contents
 
 `osrf/ros:jazzy-desktop-full` (pinned by digest) plus the build toolchain, `rmw_cyclonedds_cpp`,
-`domain_bridge`, `foxglove_bridge`, `generate_parameter_library`, the `mcap` CLI, and the solvers
+`domain_bridge`, `foxglove_bridge`, `foxglove_msgs`, `generate_parameter_library`, the `mcap` CLI, and the solvers
 built from the submodules under `dependencies/`: osqp, osqp-eigen, qpmad, Ipopt + CoinHSL, g2o,
 GSL, acados with a CasADi venv (`/opt/acados-venv`), MRPT from its PPA.
 
